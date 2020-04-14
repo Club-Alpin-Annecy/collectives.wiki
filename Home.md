@@ -1,0 +1,1 @@
+See our documentation at doc.collectives.cafannecy.fr
